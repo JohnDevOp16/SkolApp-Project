@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvTaskName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task name"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvUploadDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload date"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnDownload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Download / View File"
+        android:layout_marginBottom="12dp"
+        app:backgroundTint="#1A237E"
+        android:textColor="#FFFFFF"/>
+
+    <!-- ← THIS WAS MISSING -->
+    <Button
+        android:id="@+id/btnUploadResponse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload Response"
+        app:backgroundTint="#388E3C"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

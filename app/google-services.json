@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1071387497994",
+    "firebase_url": "https://skolapp-bee89-default-rtdb.firebaseio.com",
+    "project_id": "skolapp-bee89",
+    "storage_bucket": "skolapp-bee89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071387497994:android:132a076d4311a0ba7b71f3",
+        "android_client_info": {
+          "package_name": "com.example.skolapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2WizxevDctXolBGcFMKThl-tPbU3Mbk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
